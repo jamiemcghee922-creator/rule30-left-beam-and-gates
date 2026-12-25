@@ -1,0 +1,20 @@
+{
+  "title": "Left-Beam Shifts, White-Diagonal Gates, and the S16 Tail-Map Decomposition in Rule 30",
+  "creators": [
+    {
+      "name": "McGhee, Jamie"
+    }
+  ],
+  "description": "Partial structural results on the left side of single-seed Rule 30, covering left-beam shifts after a one-cell flip and white-diagonal gates. The note also reports an exhaustive map of the period-16 tail-map space and Lean proofs of infinitely many eventually all-white left diagonals.",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "access_right": "open",
+  "keywords": [
+    "Rule 30",
+    "elementary cellular automata",
+    "cellular automata",
+    "left diagonals",
+    "white gates",
+    "Lean"
+  ]
+}
