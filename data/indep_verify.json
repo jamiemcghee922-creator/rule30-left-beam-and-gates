@@ -1,0 +1,137 @@
+{
+  "sp_table": [
+    {
+      "P": 1,
+      "entries": 1,
+      "S_size": 1,
+      "path_states": 1,
+      "cycle_states": 0,
+      "path_frac": 1.0,
+      "mean_gap": 3.0,
+      "min_gap": 3,
+      "max_gap": 3,
+      "odd_exits": 1,
+      "even_exits": 0
+    },
+    {
+      "P": 2,
+      "entries": 3,
+      "S_size": 9,
+      "path_states": 7,
+      "cycle_states": 2,
+      "path_frac": 0.7777777777777778,
+      "mean_gap": 4.333333333333333,
+      "min_gap": 3,
+      "max_gap": 5,
+      "odd_exits": 2,
+      "even_exits": 1
+    },
+    {
+      "P": 4,
+      "entries": 15,
+      "S_size": 225,
+      "path_states": 211,
+      "cycle_states": 14,
+      "path_frac": 0.9377777777777778,
+      "mean_gap": 16.066666666666666,
+      "min_gap": 3,
+      "max_gap": 29,
+      "odd_exits": 8,
+      "even_exits": 7
+    },
+    {
+      "P": 8,
+      "entries": 255,
+      "S_size": 65025,
+      "path_states": 59515,
+      "cycle_states": 5510,
+      "path_frac": 0.9152633602460593,
+      "mean_gap": 235.3921568627451,
+      "min_gap": 3,
+      "max_gap": 668,
+      "odd_exits": 128,
+      "even_exits": 127
+    }
+  ],
+  "early_gates": [
+    {
+      "gate": 2,
+      "P_before": 1,
+      "P_after": 2,
+      "u_eq_v": "1",
+      "wt": 1,
+      "parity": 1
+    },
+    {
+      "gate": 7,
+      "P_before": 2,
+      "P_after": 4,
+      "u_eq_v": "01",
+      "wt": 1,
+      "parity": 1
+    },
+    {
+      "gate": 28,
+      "P_before": 4,
+      "P_after": 8,
+      "u_eq_v": "0111",
+      "wt": 3,
+      "parity": 1
+    },
+    {
+      "gate": 399,
+      "P_before": 8,
+      "P_after": 16,
+      "u_eq_v": "10110000",
+      "wt": 3,
+      "parity": 1
+    }
+  ],
+  "new_segments": [
+    {
+      "from_gate": 399,
+      "to_gate": 53207,
+      "gap": 52808,
+      "u0_hex": "0x9f60",
+      "v_exit_hex": "0x28c3",
+      "v_exit_bits": "1100001100010100",
+      "v_weight": 6,
+      "parity": 0,
+      "next_period": 16,
+      "dips_p8": 202,
+      "dips_p4": 10,
+      "dips_p2": 1,
+      "wt1": 11
+    },
+    {
+      "from_gate": 53207,
+      "to_gate": 58286,
+      "gap": 5079,
+      "u0_hex": "0x3082",
+      "v_exit_hex": "0x6f74",
+      "v_exit_bits": "0010111011110110",
+      "v_weight": 10,
+      "parity": 0,
+      "next_period": 16,
+      "dips_p8": 11,
+      "dips_p4": 0,
+      "dips_p2": 0,
+      "wt1": 2
+    },
+    {
+      "from_gate": 58286,
+      "to_gate": 87866,
+      "gap": 29580,
+      "u0_hex": "0xb5a7",
+      "v_exit_hex": "0x28a8",
+      "v_exit_bits": "0001010100010100",
+      "v_weight": 5,
+      "parity": 1,
+      "next_period": 32,
+      "dips_p8": 108,
+      "dips_p4": 10,
+      "dips_p2": 1,
+      "wt1": 4
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+Original diagonals 0..7620 certified eventually periodic for all later rows (finite certificate).
+Trapped sites from previous 1,044-site sample: 326
+fully certified (every diagonal k..7600 certified to agree with shift s for all later rows): 326
+failures: []
+  channel 3: n=11 certified 11; max over sites of latest certified-from row: 10205
+  channel 8: n=25 certified 25; max over sites of latest certified-from row: 10396
+  channel 29: n=62 certified 62; max over sites of latest certified-from row: 10442
+  channel 400: n=228 certified 228; max over sites of latest certified-from row: 10382

@@ -1,0 +1,43 @@
+Bounded scan: every cell with 10 <= t0 <= 120, -t0 <= j0 <= t0: 14541 cells, evolved to row 1500.
+trapped cells: 4992  by channel: {3: 222, 8: 388, 29: 1277, 400: 3105}
+trapped cells with a shift match across the beam region: 4992 of 4992
+  channel 3: n=222 shift mod 16 counts: {1: 30, 3: 33, 5: 23, 7: 25, 9: 26, 11: 23, 13: 31, 15: 31}
+  channel 8: n=388 shift mod 16 counts: {2: 95, 6: 96, 10: 100, 14: 97}
+  channel 29: n=1277 shift mod 16 counts: {4: 663, 12: 614}
+  channel 400: n=3105 shift mod 16 counts: {8: 3105}
+white diagonal left of trapped channel white in flipped pattern from trapping to T: 4992 of 4992
+all diagonals left of trapped channel unchanged from trapping to T: 4992 of 4992
+trapped channel equals complement of original from trapping to T: 4992 of 4992
+trapped channel damaged on every row from trapping to T: 4992 of 4992
+flipped diagonal k+1 black from trapping + n rows, max n: 6
+flipped diagonal k+2 equals complement of original from trapping + n rows onward, max n: 7
+gates (later all-white diagonals right of the trapped channel): 2719
+  predicted outgoing class from channel value at lock row = final class: 2719 of 2719
+  flipped diagonals w-2 and w-1 equal from lock row to T: 2719 of 2719
+  diagonal w white in flipped pattern from lock row to T: 2719 of 2719
+  gate w=7 -> channel 8: n=222, lock delay (last black row - ttrap) min 2 max 5, bit counts {0: 110, 1: 112}
+  gate w=28 -> channel 29: n=610, lock delay (last black row - ttrap) min 13 max 31, bit counts {0: 307, 1: 303}
+  gate w=399 -> channel 400: n=1887, lock delay (last black row - ttrap) min 394 max 515, bit counts {0: 965, 1: 922}
+shift equals half-period of trapped channel plus half-periods of later channels whose bit = 1: 4992 of 4992
+  channel 3: (bits at later gates, shift mod 16): count
+     ((0, 0, 0), 1): 30
+     ((0, 0, 1), 9): 26
+     ((0, 1, 0), 5): 23
+     ((0, 1, 1), 13): 31
+     ((1, 0, 0), 3): 33
+     ((1, 0, 1), 11): 23
+     ((1, 1, 0), 7): 25
+     ((1, 1, 1), 15): 31
+  channel 8: (bits at later gates, shift mod 16): count
+     ((0, 0), 2): 95
+     ((0, 1), 10): 100
+     ((1, 0), 6): 96
+     ((1, 1), 14): 97
+  channel 29: (bits at later gates, shift mod 16): count
+     ((0,), 4): 663
+     ((1,), 12): 614
+previous 1,044-site sample: 1044 sites; those inside this scan (t0 <= 120): 396; trapped among them: 156
+  channel 3: n=11 shifts {1: 2, 5: 1, 9: 2, 11: 3, 13: 2, 15: 1}
+  channel 8: n=15 shifts {2: 7, 6: 1, 10: 1, 14: 6}
+  channel 29: n=46 shifts {4: 26, 12: 20}
+  channel 400: n=84 shifts {8: 84}

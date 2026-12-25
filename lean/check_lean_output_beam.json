@@ -1,0 +1,1036 @@
+{
+    "claim": "partial",
+    "declared": [
+        {
+            "kind": "def",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.IsLeftFront",
+            "standardAxioms": true
+        },
+        {
+            "kind": "def",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.IsRule30",
+            "standardAxioms": true
+        },
+        {
+            "kind": "def",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.IsRule30From",
+            "standardAxioms": true
+        },
+        {
+            "kind": "inductive",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.TrapConfig",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.cell_diag_0",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.cell_diag_1",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.cell_diag_2_white",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.cell_diag_3_complement_eq_shift_1",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.cell_diag_3_exact",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.cell_diag_4_black",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.cell_diag_5_eq_6",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.cell_diag_5_exact",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.cell_diag_6_exact",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.cell_diag_7_white",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.cell_diag_8_complement_eq_shift_2",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.cell_diag_8_exact",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.cell_diag_9_black",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.cell_isRule30",
+            "standardAxioms": true
+        },
+        {
+            "kind": "def",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.damage",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.damage_eq_false_iff",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.damage_eq_true_iff",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.damage_left_bound",
+            "standardAxioms": true
+        },
+        {
+            "kind": "def",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.diag",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.diag_rule",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.diag_shiftDiag",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.diff_behind_white_gates",
+            "standardAxioms": true
+        },
+        {
+            "kind": "def",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.flipped",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.flipped_at_t0",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.flipped_isRule30From",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.flipped_step",
+            "standardAxioms": true
+        },
+        {
+            "kind": "def",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.instDecidableEqTrapConfig",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.isRule30From_mono",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.leftFront_diag_mono",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.leftFront_exists",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.lemma_1_reset",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.lemma_2_fixed_by_two_left",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.lemma_3_two_states_behind_white",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.lemma_3_two_states_const",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.lemma_4_white_returns",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.lemma_G1_end_black_run",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.lemma_G1_last_black_driver",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.lemma_G2_black_gate_reset",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.lemma_G3_white_gate_free",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.persistence_principle_1_29",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.prop_G4_lock_row_parity",
+            "standardAxioms": true
+        },
+        {
+            "kind": "def",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.shiftDiag",
+            "standardAxioms": true
+        },
+        {
+            "kind": "def",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.shiftFormula",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.shiftFormula_injective",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.shiftFormula_pos",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.theorem_1_trapped_channel_complement",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.theorem_1_trapped_channel_half_period_shift",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.theorem_2_white_gate_binary_choice",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.theorem_A_left_undamaged",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.theorem_A_passed_diag_undamaged",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.theorem_B_trapped_channel_damaged",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.theorem_C_right_edge_damaged",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.theorem_C_right_of_edge_undamaged",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.theorem_D_agreement_persists",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.theorem_D_shift_isRule30From",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.theorem_E_trapped_neighbors",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.theorem_G5_equal_case",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.theorem_G5_late_gate_bit",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.theorem_early_gate_bit",
+            "standardAxioms": true
+        },
+        {
+            "kind": "def",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.xorRange",
+            "standardAxioms": true
+        },
+        {
+            "kind": "def",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.TrapConfig.casesOn",
+            "standardAxioms": true
+        },
+        {
+            "kind": "constructor",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.TrapConfig.ch29",
+            "standardAxioms": true
+        },
+        {
+            "kind": "constructor",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.TrapConfig.ch3",
+            "standardAxioms": true
+        },
+        {
+            "kind": "constructor",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.TrapConfig.ch400",
+            "standardAxioms": true
+        },
+        {
+            "kind": "constructor",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.TrapConfig.ch8",
+            "standardAxioms": true
+        },
+        {
+            "kind": "def",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.TrapConfig.ctorElim",
+            "standardAxioms": true
+        },
+        {
+            "kind": "def",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.TrapConfig.ctorElimType",
+            "standardAxioms": true
+        },
+        {
+            "kind": "def",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.TrapConfig.ctorIdx",
+            "standardAxioms": true
+        },
+        {
+            "kind": "def",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.TrapConfig.noConfusion",
+            "standardAxioms": true
+        },
+        {
+            "kind": "def",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.TrapConfig.noConfusionType",
+            "standardAxioms": true
+        },
+        {
+            "kind": "recursor",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.TrapConfig.rec",
+            "standardAxioms": true
+        },
+        {
+            "kind": "def",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.TrapConfig.recOn",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.flipped.eq_1",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.flipped.eq_2",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.flipped.eq_def",
+            "standardAxioms": true
+        },
+        {
+            "kind": "def",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.flipped.match_1",
+            "standardAxioms": true
+        },
+        {
+            "kind": "def",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.instDecidableEqTrapConfig.decEq",
+            "standardAxioms": true
+        },
+        {
+            "kind": "def",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.shiftFormula.match_1",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.xorRange.eq_1",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.xorRange.eq_2",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.xorRange.eq_def",
+            "standardAxioms": true
+        },
+        {
+            "kind": "def",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.xorRange.match_1",
+            "standardAxioms": true
+        },
+        {
+            "kind": "def",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.TrapConfig.ch29.elim",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.TrapConfig.ch29.inj",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.TrapConfig.ch29.injEq",
+            "standardAxioms": true
+        },
+        {
+            "kind": "def",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.TrapConfig.ch29.noConfusion",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.TrapConfig.ch29.sizeOf_spec",
+            "standardAxioms": true
+        },
+        {
+            "kind": "def",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.TrapConfig.ch3.elim",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.TrapConfig.ch3.inj",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.TrapConfig.ch3.injEq",
+            "standardAxioms": true
+        },
+        {
+            "kind": "def",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.TrapConfig.ch3.noConfusion",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.TrapConfig.ch3.sizeOf_spec",
+            "standardAxioms": true
+        },
+        {
+            "kind": "def",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.TrapConfig.ch400.elim",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.TrapConfig.ch400.sizeOf_spec",
+            "standardAxioms": true
+        },
+        {
+            "kind": "def",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.TrapConfig.ch8.elim",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.TrapConfig.ch8.inj",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.TrapConfig.ch8.injEq",
+            "standardAxioms": true
+        },
+        {
+            "kind": "def",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.TrapConfig.ch8.noConfusion",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.TrapConfig.ch8.sizeOf_spec",
+            "standardAxioms": true
+        },
+        {
+            "kind": "def",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.instDecidableEqTrapConfig.decEq.match_1",
+            "standardAxioms": true
+        }
+    ],
+    "headlines": [
+        {
+            "axioms": [
+                "propext",
+                "Quot.sound"
+            ],
+            "found": true,
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.theorem_C_right_edge_damaged",
+            "ok": true,
+            "problems": [],
+            "typeMatches": true
+        },
+        {
+            "axioms": [
+                "propext",
+                "Quot.sound"
+            ],
+            "found": true,
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.theorem_C_right_of_edge_undamaged",
+            "ok": true,
+            "problems": [],
+            "typeMatches": true
+        },
+        {
+            "axioms": [
+                "propext",
+                "Quot.sound"
+            ],
+            "found": true,
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.leftFront_exists",
+            "ok": true,
+            "problems": [],
+            "typeMatches": true
+        },
+        {
+            "axioms": [
+                "propext",
+                "Classical.choice",
+                "Quot.sound"
+            ],
+            "found": true,
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.leftFront_diag_mono",
+            "ok": true,
+            "problems": [],
+            "typeMatches": true
+        },
+        {
+            "axioms": [],
+            "found": true,
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.theorem_A_left_undamaged",
+            "ok": true,
+            "problems": [],
+            "typeMatches": true
+        },
+        {
+            "axioms": [
+                "propext",
+                "Classical.choice",
+                "Quot.sound"
+            ],
+            "found": true,
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.theorem_A_passed_diag_undamaged",
+            "ok": true,
+            "problems": [],
+            "typeMatches": true
+        },
+        {
+            "axioms": [
+                "propext",
+                "Quot.sound"
+            ],
+            "found": true,
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.theorem_B_trapped_channel_damaged",
+            "ok": true,
+            "problems": [],
+            "typeMatches": true
+        },
+        {
+            "axioms": [
+                "propext",
+                "Quot.sound"
+            ],
+            "found": true,
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.theorem_D_shift_isRule30From",
+            "ok": true,
+            "problems": [],
+            "typeMatches": true
+        },
+        {
+            "axioms": [
+                "propext",
+                "Quot.sound"
+            ],
+            "found": true,
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.theorem_D_agreement_persists",
+            "ok": true,
+            "problems": [],
+            "typeMatches": true
+        },
+        {
+            "axioms": [
+                "propext",
+                "Classical.choice",
+                "Quot.sound"
+            ],
+            "found": true,
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.theorem_E_trapped_neighbors",
+            "ok": true,
+            "problems": [],
+            "typeMatches": true
+        },
+        {
+            "axioms": [
+                "propext",
+                "Quot.sound"
+            ],
+            "found": true,
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.lemma_1_reset",
+            "ok": true,
+            "problems": [],
+            "typeMatches": true
+        },
+        {
+            "axioms": [
+                "propext",
+                "Quot.sound"
+            ],
+            "found": true,
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.persistence_principle_1_29",
+            "ok": true,
+            "problems": [],
+            "typeMatches": true
+        },
+        {
+            "axioms": [
+                "propext",
+                "Quot.sound"
+            ],
+            "found": true,
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.lemma_2_fixed_by_two_left",
+            "ok": true,
+            "problems": [],
+            "typeMatches": true
+        },
+        {
+            "axioms": [
+                "propext",
+                "Quot.sound"
+            ],
+            "found": true,
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.lemma_3_two_states_const",
+            "ok": true,
+            "problems": [],
+            "typeMatches": true
+        },
+        {
+            "axioms": [
+                "propext",
+                "Quot.sound"
+            ],
+            "found": true,
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.lemma_3_two_states_behind_white",
+            "ok": true,
+            "problems": [],
+            "typeMatches": true
+        },
+        {
+            "axioms": [
+                "propext",
+                "Quot.sound"
+            ],
+            "found": true,
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.lemma_4_white_returns",
+            "ok": true,
+            "problems": [],
+            "typeMatches": true
+        },
+        {
+            "axioms": [
+                "propext",
+                "Quot.sound"
+            ],
+            "found": true,
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.theorem_1_trapped_channel_complement",
+            "ok": true,
+            "problems": [],
+            "typeMatches": true
+        },
+        {
+            "axioms": [
+                "propext",
+                "Quot.sound"
+            ],
+            "found": true,
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.theorem_1_trapped_channel_half_period_shift",
+            "ok": true,
+            "problems": [],
+            "typeMatches": true
+        },
+        {
+            "axioms": [
+                "propext",
+                "Quot.sound"
+            ],
+            "found": true,
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.theorem_2_white_gate_binary_choice",
+            "ok": true,
+            "problems": [],
+            "typeMatches": true
+        },
+        {
+            "axioms": [],
+            "found": true,
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.shiftFormula_injective",
+            "ok": true,
+            "problems": [],
+            "typeMatches": true
+        },
+        {
+            "axioms": [],
+            "found": true,
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.shiftFormula_pos",
+            "ok": true,
+            "problems": [],
+            "typeMatches": true
+        },
+        {
+            "axioms": [
+                "propext",
+                "Quot.sound"
+            ],
+            "found": true,
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.cell_diag_0",
+            "ok": true,
+            "problems": [],
+            "typeMatches": true
+        },
+        {
+            "axioms": [
+                "propext",
+                "Quot.sound"
+            ],
+            "found": true,
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.cell_diag_1",
+            "ok": true,
+            "problems": [],
+            "typeMatches": true
+        },
+        {
+            "axioms": [
+                "propext",
+                "Quot.sound"
+            ],
+            "found": true,
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.cell_diag_2_white",
+            "ok": true,
+            "problems": [],
+            "typeMatches": true
+        },
+        {
+            "axioms": [
+                "propext",
+                "Quot.sound"
+            ],
+            "found": true,
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.cell_diag_3_exact",
+            "ok": true,
+            "problems": [],
+            "typeMatches": true
+        },
+        {
+            "axioms": [
+                "propext",
+                "Quot.sound"
+            ],
+            "found": true,
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.cell_diag_3_complement_eq_shift_1",
+            "ok": true,
+            "problems": [],
+            "typeMatches": true
+        },
+        {
+            "axioms": [
+                "propext",
+                "Quot.sound"
+            ],
+            "found": true,
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.cell_diag_4_black",
+            "ok": true,
+            "problems": [],
+            "typeMatches": true
+        },
+        {
+            "axioms": [
+                "propext",
+                "Quot.sound"
+            ],
+            "found": true,
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.cell_diag_5_exact",
+            "ok": true,
+            "problems": [],
+            "typeMatches": true
+        },
+        {
+            "axioms": [
+                "propext",
+                "Quot.sound"
+            ],
+            "found": true,
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.cell_diag_6_exact",
+            "ok": true,
+            "problems": [],
+            "typeMatches": true
+        },
+        {
+            "axioms": [
+                "propext",
+                "Quot.sound"
+            ],
+            "found": true,
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.cell_diag_5_eq_6",
+            "ok": true,
+            "problems": [],
+            "typeMatches": true
+        },
+        {
+            "axioms": [
+                "propext",
+                "Quot.sound"
+            ],
+            "found": true,
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.cell_diag_7_white",
+            "ok": true,
+            "problems": [],
+            "typeMatches": true
+        },
+        {
+            "axioms": [
+                "propext",
+                "Quot.sound"
+            ],
+            "found": true,
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.cell_diag_8_exact",
+            "ok": true,
+            "problems": [],
+            "typeMatches": true
+        },
+        {
+            "axioms": [
+                "propext",
+                "Quot.sound"
+            ],
+            "found": true,
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.cell_diag_8_complement_eq_shift_2",
+            "ok": true,
+            "problems": [],
+            "typeMatches": true
+        },
+        {
+            "axioms": [
+                "propext",
+                "Quot.sound"
+            ],
+            "found": true,
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.cell_diag_9_black",
+            "ok": true,
+            "problems": [],
+            "typeMatches": true
+        },
+        {
+            "axioms": [
+                "propext",
+                "Quot.sound"
+            ],
+            "found": true,
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.lemma_G1_end_black_run",
+            "ok": true,
+            "problems": [],
+            "typeMatches": true
+        },
+        {
+            "axioms": [
+                "propext",
+                "Quot.sound"
+            ],
+            "found": true,
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.lemma_G1_last_black_driver",
+            "ok": true,
+            "problems": [],
+            "typeMatches": true
+        },
+        {
+            "axioms": [
+                "propext",
+                "Quot.sound"
+            ],
+            "found": true,
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.lemma_G2_black_gate_reset",
+            "ok": true,
+            "problems": [],
+            "typeMatches": true
+        },
+        {
+            "axioms": [
+                "propext",
+                "Quot.sound"
+            ],
+            "found": true,
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.lemma_G3_white_gate_free",
+            "ok": true,
+            "problems": [],
+            "typeMatches": true
+        },
+        {
+            "axioms": [
+                "propext",
+                "Quot.sound"
+            ],
+            "found": true,
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.prop_G4_lock_row_parity",
+            "ok": true,
+            "problems": [],
+            "typeMatches": true
+        },
+        {
+            "axioms": [
+                "propext",
+                "Quot.sound"
+            ],
+            "found": true,
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.theorem_G5_late_gate_bit",
+            "ok": true,
+            "problems": [],
+            "typeMatches": true
+        },
+        {
+            "axioms": [
+                "propext",
+                "Quot.sound"
+            ],
+            "found": true,
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.theorem_G5_equal_case",
+            "ok": true,
+            "problems": [],
+            "typeMatches": true
+        },
+        {
+            "axioms": [
+                "propext",
+                "Quot.sound"
+            ],
+            "found": true,
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30LeftBeamGates.theorem_early_gate_bit",
+            "ok": true,
+            "problems": [],
+            "typeMatches": true
+        }
+    ],
+    "importsStatements": true,
+    "module": "Ruliology.CellularAutomata.Rule30LeftBeamGates",
+    "newAxioms": [],
+    "official": [],
+    "reasons": [],
+    "replay": {
+        "constants": 332,
+        "ok": true
+    },
+    "verdict": "pass",
+    "verifiedTargets": []
+}

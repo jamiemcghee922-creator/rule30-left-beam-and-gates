@@ -1,0 +1,123 @@
+Candidate explanations of the gate bit..
+Score = majority-correct / gates. "mixed" = groups containing both bit values.
+A candidate determines the bit in the tested data only if mixed = 0.
+=== broader scan, gate 7: 222 gates, bits {0: 110, 1: 112}
+   flipped cell value at (t0, j0)                     112/222   groups     2 mixed     2
+   t0 mod 2                                           112/222   groups     2 mixed     2
+   t0 mod 16                                          166/222   groups    16 mixed     8
+   j0 mod 16                                          167/222   groups    16 mixed     8
+   d0 = t0 + j0 mod 16                                112/222   groups     3 mixed     3
+   t0 - j0 mod 16                                     167/222   groups    12 mixed     4
+   trapping row tt mod 16                             167/222   groups    16 mixed     8
+   left-front history D(t) from flip to trapping      112/222   groups     3 mixed     3
+   incoming class                                     112/222   groups     1 mixed     1
+   tb mod p (p = period of channel q)                 112/222   groups     2 mixed     2
+   tb mod 32                                          113/222   groups    16 mixed    16
+   lock row t1 mod 16                                 112/222   groups     8 mixed     8
+   incoming class + tb mod p                          112/222   groups     2 mixed     2
+   incoming class + tb mod 2p                         112/222   groups     4 mixed     4
+   incoming class + lock row t1 mod 16                112/222   groups     8 mixed     8
+   u alone                                            112/222   groups     2 mixed     2
+   case (late / early same / early before)            112/222   groups     1 mixed     1
+   local prediction of this report                    222/222   groups     2 mixed     0
+   the flip site itself (reference)                   222/222   groups   222 mixed     0
+=== broader scan, gate 28: 610 gates, bits {0: 307, 1: 303}
+   flipped cell value at (t0, j0)                     308/610   groups     2 mixed     2
+   t0 mod 2                                           307/610   groups     2 mixed     2
+   t0 mod 16                                          417/610   groups    16 mixed    16
+   j0 mod 16                                          392/610   groups    16 mixed    12
+   d0 = t0 + j0 mod 16                                310/610   groups     8 mixed     8
+   t0 - j0 mod 16                                     496/610   groups    16 mixed    10
+   trapping row tt mod 16                             362/610   groups    16 mixed    16
+   left-front history D(t) from flip to trapping      310/610   groups    14 mixed    14
+   incoming class                                     307/610   groups     3 mixed     3
+   tb mod p (p = period of channel q)                 609/610   groups     8 mixed     1
+   tb mod 32                                          609/610   groups    32 mixed     1
+   lock row t1 mod 16                                 608/610   groups    16 mixed     2
+   incoming class + tb mod p                          609/610   groups    10 mixed     1
+   incoming class + tb mod 2p                         609/610   groups    20 mixed     1
+   incoming class + lock row t1 mod 16                608/610   groups    21 mixed     2
+   u alone                                            308/610   groups     2 mixed     2
+   case (late / early same / early before)            308/610   groups     3 mixed     1
+   local prediction of this report                    610/610   groups     2 mixed     0
+   the flip site itself (reference)                   610/610   groups   610 mixed     0
+=== broader scan, gate 399: 1887 gates, bits {0: 965, 1: 922}
+   flipped cell value at (t0, j0)                     965/1887  groups     2 mixed     2
+   t0 mod 2                                           965/1887  groups     2 mixed     2
+   t0 mod 16                                         1090/1887  groups    16 mixed    16
+   j0 mod 16                                         1040/1887  groups    16 mixed    16
+   d0 = t0 + j0 mod 16                                998/1887  groups    16 mixed    16
+   t0 - j0 mod 16                                    1012/1887  groups    16 mixed    16
+   trapping row tt mod 16                            1169/1887  groups    16 mixed    16
+   left-front history D(t) from flip to trapping     1092/1887  groups   160 mixed   103
+   incoming class                                     985/1887  groups     7 mixed     7
+   tb mod p (p = period of channel q)                1801/1887  groups    16 mixed     7
+   tb mod 32                                         1801/1887  groups    31 mixed    11
+   lock row t1 mod 16                                1749/1887  groups    16 mixed     5
+   incoming class + tb mod p                         1883/1887  groups    26 mixed     2
+   incoming class + tb mod 2p                        1884/1887  groups    47 mixed     1
+   incoming class + lock row t1 mod 16               1820/1887  groups    29 mixed     7
+   u alone                                            965/1887  groups     2 mixed     2
+   case (late / early same / early before)           1006/1887  groups     3 mixed     2
+   local prediction of this report                   1887/1887  groups     2 mixed     0
+   the flip site itself (reference)                  1887/1887  groups  1887 mixed     0
+=== previous sample, gate 7: 11 gates, bits {0: 7, 1: 4}
+   flipped cell value at (t0, j0)                       7/11    groups     1 mixed     1
+   t0 mod 2                                             7/11    groups     1 mixed     1
+   t0 mod 16                                            9/11    groups     7 mixed     2
+   j0 mod 16                                           11/11    groups     9 mixed     0
+   d0 = t0 + j0 mod 16                                  7/11    groups     2 mixed     2
+   t0 - j0 mod 16                                      11/11    groups     7 mixed     0
+   trapping row tt mod 16                              11/11    groups     9 mixed     0
+   left-front history D(t) from flip to trapping        7/11    groups     2 mixed     2
+   incoming class                                       7/11    groups     1 mixed     1
+   tb mod p (p = period of channel q)                  11/11    groups     2 mixed     0
+   tb mod 32                                           11/11    groups    10 mixed     0
+   lock row t1 mod 16                                  11/11    groups     7 mixed     0
+   incoming class + tb mod p                           11/11    groups     2 mixed     0
+   incoming class + tb mod 2p                          11/11    groups     4 mixed     0
+   incoming class + lock row t1 mod 16                 11/11    groups     7 mixed     0
+   u alone                                              7/11    groups     1 mixed     1
+   case (late / early same / early before)              7/11    groups     1 mixed     1
+   local prediction of this report                     11/11    groups     2 mixed     0
+   the flip site itself (reference)                    11/11    groups    11 mixed     0
+=== previous sample, gate 28: 36 gates, bits {0: 21, 1: 15}
+   flipped cell value at (t0, j0)                      23/36    groups     2 mixed     2
+   t0 mod 2                                            21/36    groups     1 mixed     1
+   t0 mod 16                                           29/36    groups     8 mixed     4
+   j0 mod 16                                           30/36    groups    14 mixed     6
+   d0 = t0 + j0 mod 16                                 23/36    groups     8 mixed     6
+   t0 - j0 mod 16                                      36/36    groups    14 mixed     0
+   trapping row tt mod 16                              28/36    groups    13 mixed     6
+   left-front history D(t) from flip to trapping       23/36    groups     8 mixed     6
+   incoming class                                      21/36    groups     3 mixed     3
+   tb mod p (p = period of channel q)                  36/36    groups     8 mixed     0
+   tb mod 32                                           36/36    groups    23 mixed     0
+   lock row t1 mod 16                                  36/36    groups    13 mixed     0
+   incoming class + tb mod p                           36/36    groups    10 mixed     0
+   incoming class + tb mod 2p                          36/36    groups    16 mixed     0
+   incoming class + lock row t1 mod 16                 36/36    groups    16 mixed     0
+   u alone                                             21/36    groups     2 mixed     2
+   case (late / early same / early before)             21/36    groups     1 mixed     1
+   local prediction of this report                     36/36    groups     2 mixed     0
+   the flip site itself (reference)                    36/36    groups    36 mixed     0
+=== previous sample, gate 399: 98 gates, bits {0: 50, 1: 48}
+   flipped cell value at (t0, j0)                      53/98    groups     2 mixed     2
+   t0 mod 2                                            50/98    groups     1 mixed     1
+   t0 mod 16                                           60/98    groups     8 mixed     8
+   j0 mod 16                                           63/98    groups    16 mixed    16
+   d0 = t0 + j0 mod 16                                 66/98    groups    16 mixed    12
+   t0 - j0 mod 16                                      68/98    groups    16 mixed    14
+   trapping row tt mod 16                              66/98    groups    15 mixed     9
+   left-front history D(t) from flip to trapping       80/98    groups    47 mixed    13
+   incoming class                                      58/98    groups     7 mixed     5
+   tb mod p (p = period of channel q)                  96/98    groups    12 mixed     2
+   tb mod 32                                           96/98    groups    21 mixed     2
+   lock row t1 mod 16                                  94/98    groups    13 mixed     2
+   incoming class + tb mod p                           98/98    groups    15 mixed     0
+   incoming class + tb mod 2p                          98/98    groups    24 mixed     0
+   incoming class + lock row t1 mod 16                 96/98    groups    18 mixed     1
+   u alone                                             51/98    groups     2 mixed     1
+   case (late / early same / early before)             56/98    groups     3 mixed     2
+   local prediction of this report                     98/98    groups     2 mixed     0
+   the flip site itself (reference)                    98/98    groups    98 mixed     0

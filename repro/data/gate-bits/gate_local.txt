@@ -1,0 +1,70 @@
+Local account of the gate bit..
+Local prediction: late (tb > tau): bit = u XOR O_q(tb+1);
+  early, tb = tau: bit = d1(tau) = flipped (w-1) XOR O_(w-1) at tau;
+  early, tb < tau: bit = flipped channel at tau XOR d1(tau) XOR 1.
+=== broader scan (evolved to row 1500 in the source data): gates 2719
+  flipped gate has a black cell: 2719 of 2719
+  lock row recomputed from its definition = recorded lock row: 2719 of 2719
+  members of the incoming class agree on diagonals w-2 and w-1 from the lock row on: 2719 of 2719
+  bit = flipped channel XOR keep-shifted original channel at lock row: 2719 of 2719
+  flipped diagonal w-2 is black at tb: 2719 of 2719
+  reset: flipped channel at tb+1 = 1 - flipped (w-1) at tb: 2719 of 2719
+  parity formula: flipped channel at lock row = 1 XOR parity of flipped (w-1) on rows tb..t1-1: 2719 of 2719
+  local prediction = recorded bit: 2719 of 2719
+  -- gate 7: 222 gates, bit counts {0: 110, 1: 112}, tau by incoming class: {((1, 3, 5, 7, 9, 11, 13, 15), -1): 222}
+     late: 222, prediction correct 222, u counts {0: 110, 1: 112}, bit counts {0: 110, 1: 112}
+        lock row = tb+1: 222; delayed lock: 0 (driver parity zero in 0 of them)
+        shifted gate white from tb on: 222 of 222
+  -- gate 28: 610 gates, bit counts {0: 307, 1: 303}, tau by incoming class: {((1, 5, 9, 13), 29): 110, ((2, 6, 10, 14), 28): 388, ((3, 7, 11, 15), 27): 112}
+     late: 608, prediction correct 608, u counts {0: 250, 1: 358}, bit counts {0: 306, 1: 302}
+        lock row = tb+1: 608; delayed lock: 0 (driver parity zero in 0 of them)
+        shifted gate white from tb on: 608 of 608
+     early_same: 1, prediction correct 1, u counts {0: 1}, bit counts {0: 1}
+        d1(tau) counts {0: 1}; bit counts {0: 1}
+        driver parity from tau+1 to t1-1 is zero: 1 of 1; w-1 settled (incoming) by tau+1: 1 of 1; w-1 settled by tau: 1 of 1
+        tb range 28..28
+     early_before: 1, prediction correct 1, u counts {1: 1}, bit counts {1: 1}
+        d1(tau) counts {0: 1}; flipped gate white at tau: 1 of 1
+        driver parity from tau+1 to t1-1 is zero: 1 of 1; w-1 settled (incoming) by tau+1: 1 of 1; w-1 settled by tau: 1 of 1
+        tb range 23..23
+  -- gate 399: 1887 gates, bit counts {0: 965, 1: 922}, tau by incoming class: {((1, 9), 499): 56, ((2, 10), 498): 195, ((3, 11), 497): 56, ((4, 12), 496): 1277, ((5, 13), 495): 54, ((6, 14), 494): 193, ((7, 15), 493): 56}
+     late: 1683, prediction correct 1683, u counts {0: 2, 1: 1681}, bit counts {0: 821, 1: 862}
+        lock row = tb+1: 1679; delayed lock: 4 (driver parity zero in 4 of them)
+        shifted gate white from tb on: 1683 of 1683
+     early_same: 79, prediction correct 79, u counts {1: 79}, bit counts {0: 79}
+        d1(tau) counts {0: 79}; bit counts {0: 79}
+        driver parity from tau+1 to t1-1 is zero: 79 of 79; w-1 settled (incoming) by tau+1: 79 of 79; w-1 settled by tau: 79 of 79
+        tb range 493..499
+     early_before: 125, prediction correct 125, u counts {0: 4, 1: 121}, bit counts {0: 65, 1: 60}
+        d1(tau) counts {1: 125}; flipped gate white at tau: 125 of 125
+        driver parity from tau+1 to t1-1 is zero: 125 of 125; w-1 settled (incoming) by tau+1: 125 of 125; w-1 settled by tau: 0 of 125
+        tb range 440..493
+=== previous sample (evolved to row 4000 in the source data): gates 145
+  flipped gate has a black cell: 145 of 145
+  lock row recomputed from its definition = recorded lock row: 145 of 145
+  members of the incoming class agree on diagonals w-2 and w-1 from the lock row on: 145 of 145
+  bit = flipped channel XOR keep-shifted original channel at lock row: 145 of 145
+  flipped diagonal w-2 is black at tb: 145 of 145
+  reset: flipped channel at tb+1 = 1 - flipped (w-1) at tb: 145 of 145
+  parity formula: flipped channel at lock row = 1 XOR parity of flipped (w-1) on rows tb..t1-1: 145 of 145
+  local prediction = recorded bit: 145 of 145
+  -- gate 7: 11 gates, bit counts {0: 7, 1: 4}, tau by incoming class: {((1, 3, 5, 7, 9, 11, 13, 15), -1): 11}
+     late: 11, prediction correct 11, u counts {1: 11}, bit counts {0: 7, 1: 4}
+        lock row = tb+1: 11; delayed lock: 0 (driver parity zero in 0 of them)
+        shifted gate white from tb on: 11 of 11
+  -- gate 28: 36 gates, bit counts {0: 21, 1: 15}, tau by incoming class: {((1, 5, 9, 13), 29): 7, ((2, 6, 10, 14), 28): 25, ((3, 7, 11, 15), 27): 4}
+     late: 36, prediction correct 36, u counts {0: 17, 1: 19}, bit counts {0: 21, 1: 15}
+        lock row = tb+1: 36; delayed lock: 0 (driver parity zero in 0 of them)
+        shifted gate white from tb on: 36 of 36
+  -- gate 399: 98 gates, bit counts {0: 50, 1: 48}, tau by incoming class: {((1, 9), 499): 4, ((2, 10), 498): 14, ((3, 11), 497): 3, ((4, 12), 496): 62, ((5, 13), 495): 3, ((6, 14), 494): 11, ((7, 15), 493): 1}
+     late: 86, prediction correct 86, u counts {0: 1, 1: 85}, bit counts {0: 40, 1: 46}
+        lock row = tb+1: 85; delayed lock: 1 (driver parity zero in 1 of them)
+        shifted gate white from tb on: 86 of 86
+     early_same: 6, prediction correct 6, u counts {1: 6}, bit counts {0: 6}
+        d1(tau) counts {0: 6}; bit counts {0: 6}
+        driver parity from tau+1 to t1-1 is zero: 6 of 6; w-1 settled (incoming) by tau+1: 6 of 6; w-1 settled by tau: 6 of 6
+        tb range 496..498
+     early_before: 6, prediction correct 6, u counts {1: 6}, bit counts {0: 4, 1: 2}
+        d1(tau) counts {1: 6}; flipped gate white at tau: 6 of 6
+        driver parity from tau+1 to t1-1 is zero: 6 of 6; w-1 settled (incoming) by tau+1: 6 of 6; w-1 settled by tau: 0 of 6
+        tb range 480..488

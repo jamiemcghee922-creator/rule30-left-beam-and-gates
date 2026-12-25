@@ -1,0 +1,7 @@
+untrapped sites in sample: 718
+D(T) - smallest left diagonal damaged in rows T-200..T: min 126 max 191
+sites where a left diagonal more than 0 left of... (gap<0): 0
+sites with gap == 0 (front diagonal damaged in late window): 0
+D(T) range: 2892 3392
+original pattern: periodic run (period<=256, rows T-600..T) from d=0 up to d = 2607 ; largest periodic d = 2609
+untrapped sites with D(T) > largest periodic d: 718 of 718

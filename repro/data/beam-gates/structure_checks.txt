@@ -1,0 +1,22 @@
+Structure of the single-seed pattern, window rows 2400..3900.
+left diagonals periodic (period <= 256) on the window: d = 0..1829
+all-white left diagonals inside that run: [2, 7, 28, 399]
+diagonals w in 2..1829 with diagonal w-2 equal to diagonal w-1 on the window: [2, 7, 28, 399]
+  white diagonal 2: last row where diag 0 != diag 1: 0; last black cell on diag 2: 1
+  white diagonal 7: last row where diag 5 != diag 6: None; last black cell on diag 7: None
+  white diagonal 28: last row where diag 26 != diag 27: 29; last black cell on diag 28: 30
+  white diagonal 399: last row where diag 397 != diag 398: 500; last black cell on diag 399: 500
+channel 3: period 2; complement equals shift by 1: True; diagonal 4 all black: True; diag 5 complement = shift 1: True
+channel 8: period 4; complement equals shift by 2: True; diagonal 9 all black: True; diag 10 complement = shift 2: True
+channel 29: period 8; complement equals shift by 4: True; diagonal 30 all black: True; diag 31 complement = shift 4: True
+channel 400: period 16; complement equals shift by 8: True; diagonal 401 all black: True; diag 402 complement = shift 8: True
+diagonals in the run with no black cell: [2, 7, 28, 399]
+
+Previous beam-memory sample (read only): 1044 sites, trapped 326, by channel {3: 11, 8: 25, 29: 62, 400: 228}
+  channel 3: shifts {1: 2, 5: 1, 9: 2, 11: 3, 13: 2, 15: 1}
+  channel 8: shifts {2: 8, 6: 4, 10: 6, 14: 7}
+  channel 29: shifts {4: 35, 12: 27}
+  channel 400: shifts {8: 228}
+recomputed shifts for the 326 trapped sample sites agree with the previous file: 326 of 326
+settling: diagonals that matched the shifted copy on every tested row (e.g. all-black diagonals): counted as settled; 
+settling speed in diagonal index per row between d = k+20 and d = 1400: min 0.727, max 0.810, median 0.756 over 322 sites

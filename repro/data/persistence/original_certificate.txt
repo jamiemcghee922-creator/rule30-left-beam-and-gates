@@ -1,0 +1,17 @@
+Original single-seed pattern computed to row 30000. Certificate for left diagonals 0..7600.
+base diagonals 0 and 1 all black on computed rows (proved for all rows by the edge argument): True
+certificate base values: d=0 (0, 1, [1]), d=1 (1, 1, [1])
+independent re-verification of all induction steps d = 2..7600: failures = 0 []
+periods of certified diagonals: {1: 10, 2: 8, 4: 37, 8: 372, 16: 7174}
+certified all-white diagonals: [2, 7, 28, 399]
+certified all-black diagonals: [0, 1, 4, 9, 30, 401]
+latest certified start row: 10134
+  white diagonal 2: certified diagonals 0 and 1 equal (as periodic descriptions): True
+  white diagonal 7: certified diagonals 5 and 6 equal (as periodic descriptions): True
+  white diagonal 28: certified diagonals 26 and 27 equal (as periodic descriptions): True
+  white diagonal 399: certified diagonals 397 and 398 equal (as periodic descriptions): True
+diagonals w in 2..7600 whose certified descriptions of w-2 and w-1 are equal: [2, 7, 28, 399]
+channel 3: complement equals shift by 1 (certified description): True; diagonal 5: complement equals shift by 1: True
+channel 8: complement equals shift by 2 (certified description): True; diagonal 10: complement equals shift by 2: True
+channel 29: complement equals shift by 4 (certified description): True; diagonal 31: complement equals shift by 4: True
+channel 400: complement equals shift by 8 (certified description): True; diagonal 402: complement equals shift by 8: True

@@ -1,0 +1,758 @@
+{
+    "claim": "partial",
+    "declared": [
+        {
+            "kind": "def",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.EventuallyAllBlack",
+            "standardAxioms": true
+        },
+        {
+            "kind": "def",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.EventuallyAllWhite",
+            "standardAxioms": true
+        },
+        {
+            "kind": "def",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.EventuallyPeriodicWith",
+            "standardAxioms": true
+        },
+        {
+            "kind": "def",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.HasPeriodicTail",
+            "standardAxioms": true
+        },
+        {
+            "kind": "def",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.IsNonZeroTail",
+            "standardAxioms": true
+        },
+        {
+            "kind": "def",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.IsOneTail",
+            "standardAxioms": true
+        },
+        {
+            "kind": "def",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.IsPeriodic",
+            "standardAxioms": true
+        },
+        {
+            "kind": "def",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.IsTail",
+            "standardAxioms": true
+        },
+        {
+            "kind": "def",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.IsZeroTail",
+            "standardAxioms": true
+        },
+        {
+            "kind": "def",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.encodePair",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.encodePair_injective",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.encodePair_lt",
+            "standardAxioms": true
+        },
+        {
+            "kind": "def",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.encodeTail",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.encodeTail_eq_zero_iff",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.encodeTail_injective",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.encodeTail_lt",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.encodeTail_pos_of_nonZero",
+            "standardAxioms": true
+        },
+        {
+            "kind": "def",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.extractTail",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.extractTail_isTail",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.hasPeriodicTail_unique",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.isNonZeroTail_exists_in_window",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.isOneTail_iff_eventuallyAllBlack",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.isPeriodic_add_mul",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.isPeriodic_mod",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.isPeriodic_mul_period",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.isTail_mono_T",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.isTail_mul_period",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.isTail_to_eventuallyPeriodicWith",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.isZeroTail_iff_eventuallyAllWhite",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.isZeroTail_or_isNonZeroTail",
+            "standardAxioms": true
+        },
+        {
+            "kind": "def",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.leftDiag",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.leftDiag_all_black_iff_prev2_white",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.leftDiag_channel_nonZero",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.leftDiag_eventuallyPeriodic",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.leftDiag_eventually_pow2_periodic",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.leftDiag_memory",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.leftDiag_memory_iter",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.leftDiag_no_two_consecutive_white",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.leftDiag_one",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.leftDiag_reset",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.leftDiag_step",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.leftDiag_tail_of_nonZero",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.leftDiag_two",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.leftDiag_white_gate_even_period",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.leftDiag_white_gate_odd_complement",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.leftDiag_white_gate_odd_period",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.leftDiag_white_gate_shift_P",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.leftDiag_zero",
+            "standardAxioms": true
+        },
+        {
+            "kind": "def",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.periodParity",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.pigeonhole_nat",
+            "standardAxioms": true
+        },
+        {
+            "kind": "def",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.stepRec",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.stepRec_add",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.stepRec_indep",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.stepRec_periodic",
+            "standardAxioms": true
+        },
+        {
+            "kind": "def",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.tailNext",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.tailNext_isPeriodic",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.tailNext_recurrence",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.tailNext_unique",
+            "standardAxioms": true
+        },
+        {
+            "kind": "def",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.tailOrbit",
+            "standardAxioms": true
+        },
+        {
+            "kind": "def",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.tailPrev",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.theorem_G1_all_black_iff",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.theorem_G1_white_gate_iff",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.theorem_G2_partial_reset_recovery",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.theorem_G2_tailMap_injective",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.theorem_G2_tailPrev_left_inv",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.theorem_G3_infinitely_many_white_gates",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.theorem_G3_next_white_gate",
+            "standardAxioms": true
+        },
+        {
+            "kind": "def",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.xorSum",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.xorSum_eq_periodParity",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.xorSum_periodic_shift",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.xorSum_succ_start",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.encodeTail.eq_1",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.encodeTail.eq_2",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.encodeTail.eq_def",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.stepRec.eq_1",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.stepRec.eq_2",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.stepRec.eq_def",
+            "standardAxioms": true
+        },
+        {
+            "kind": "def",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.stepRec.match_1",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.xorSum.eq_1",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.xorSum.eq_2",
+            "standardAxioms": true
+        },
+        {
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.xorSum.eq_def",
+            "standardAxioms": true
+        },
+        {
+            "kind": "def",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.xorSum.match_1",
+            "standardAxioms": true
+        }
+    ],
+    "headlines": [
+        {
+            "axioms": [
+                "propext",
+                "Quot.sound"
+            ],
+            "found": true,
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.leftDiag_step",
+            "ok": true,
+            "problems": [],
+            "typeMatches": true
+        },
+        {
+            "axioms": [
+                "propext",
+                "Quot.sound"
+            ],
+            "found": true,
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.leftDiag_zero",
+            "ok": true,
+            "problems": [],
+            "typeMatches": true
+        },
+        {
+            "axioms": [
+                "propext",
+                "Quot.sound"
+            ],
+            "found": true,
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.leftDiag_one",
+            "ok": true,
+            "problems": [],
+            "typeMatches": true
+        },
+        {
+            "axioms": [
+                "propext",
+                "Quot.sound"
+            ],
+            "found": true,
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.leftDiag_two",
+            "ok": true,
+            "problems": [],
+            "typeMatches": true
+        },
+        {
+            "axioms": [
+                "propext",
+                "Quot.sound"
+            ],
+            "found": true,
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.leftDiag_reset",
+            "ok": true,
+            "problems": [],
+            "typeMatches": true
+        },
+        {
+            "axioms": [
+                "propext",
+                "Quot.sound"
+            ],
+            "found": true,
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.leftDiag_memory",
+            "ok": true,
+            "problems": [],
+            "typeMatches": true
+        },
+        {
+            "axioms": [
+                "propext",
+                "Quot.sound"
+            ],
+            "found": true,
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.tailNext_isPeriodic",
+            "ok": true,
+            "problems": [],
+            "typeMatches": true
+        },
+        {
+            "axioms": [
+                "propext",
+                "Quot.sound"
+            ],
+            "found": true,
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.tailNext_recurrence",
+            "ok": true,
+            "problems": [],
+            "typeMatches": true
+        },
+        {
+            "axioms": [
+                "propext",
+                "Quot.sound"
+            ],
+            "found": true,
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.tailNext_unique",
+            "ok": true,
+            "problems": [],
+            "typeMatches": true
+        },
+        {
+            "axioms": [
+                "propext",
+                "Quot.sound"
+            ],
+            "found": true,
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.leftDiag_tail_of_nonZero",
+            "ok": true,
+            "problems": [],
+            "typeMatches": true
+        },
+        {
+            "axioms": [
+                "propext",
+                "Quot.sound"
+            ],
+            "found": true,
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.leftDiag_white_gate_shift_P",
+            "ok": true,
+            "problems": [],
+            "typeMatches": true
+        },
+        {
+            "axioms": [
+                "propext",
+                "Quot.sound"
+            ],
+            "found": true,
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.leftDiag_white_gate_even_period",
+            "ok": true,
+            "problems": [],
+            "typeMatches": true
+        },
+        {
+            "axioms": [
+                "propext",
+                "Quot.sound"
+            ],
+            "found": true,
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.leftDiag_white_gate_odd_complement",
+            "ok": true,
+            "problems": [],
+            "typeMatches": true
+        },
+        {
+            "axioms": [
+                "propext",
+                "Quot.sound"
+            ],
+            "found": true,
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.leftDiag_white_gate_odd_period",
+            "ok": true,
+            "problems": [],
+            "typeMatches": true
+        },
+        {
+            "axioms": [
+                "propext",
+                "Quot.sound"
+            ],
+            "found": true,
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.leftDiag_channel_nonZero",
+            "ok": true,
+            "problems": [],
+            "typeMatches": true
+        },
+        {
+            "axioms": [
+                "propext",
+                "Classical.choice",
+                "Quot.sound"
+            ],
+            "found": true,
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.leftDiag_eventually_pow2_periodic",
+            "ok": true,
+            "problems": [],
+            "typeMatches": true
+        },
+        {
+            "axioms": [
+                "propext",
+                "Classical.choice",
+                "Quot.sound"
+            ],
+            "found": true,
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.leftDiag_eventuallyPeriodic",
+            "ok": true,
+            "problems": [],
+            "typeMatches": true
+        },
+        {
+            "axioms": [
+                "propext",
+                "Quot.sound"
+            ],
+            "found": true,
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.theorem_G1_white_gate_iff",
+            "ok": true,
+            "problems": [],
+            "typeMatches": true
+        },
+        {
+            "axioms": [
+                "propext",
+                "Quot.sound"
+            ],
+            "found": true,
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.theorem_G1_all_black_iff",
+            "ok": true,
+            "problems": [],
+            "typeMatches": true
+        },
+        {
+            "axioms": [
+                "propext",
+                "Classical.choice",
+                "Quot.sound"
+            ],
+            "found": true,
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.leftDiag_no_two_consecutive_white",
+            "ok": true,
+            "problems": [],
+            "typeMatches": true
+        },
+        {
+            "axioms": [
+                "propext",
+                "Classical.choice",
+                "Quot.sound"
+            ],
+            "found": true,
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.leftDiag_all_black_iff_prev2_white",
+            "ok": true,
+            "problems": [],
+            "typeMatches": true
+        },
+        {
+            "axioms": [
+                "propext",
+                "Quot.sound"
+            ],
+            "found": true,
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.theorem_G2_tailPrev_left_inv",
+            "ok": true,
+            "problems": [],
+            "typeMatches": true
+        },
+        {
+            "axioms": [
+                "propext",
+                "Quot.sound"
+            ],
+            "found": true,
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.theorem_G2_tailMap_injective",
+            "ok": true,
+            "problems": [],
+            "typeMatches": true
+        },
+        {
+            "axioms": [
+                "propext",
+                "Quot.sound"
+            ],
+            "found": true,
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.theorem_G2_partial_reset_recovery",
+            "ok": true,
+            "problems": [],
+            "typeMatches": true
+        },
+        {
+            "axioms": [
+                "propext",
+                "Quot.sound"
+            ],
+            "found": true,
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.pigeonhole_nat",
+            "ok": true,
+            "problems": [],
+            "typeMatches": true
+        },
+        {
+            "axioms": [
+                "propext",
+                "Classical.choice",
+                "Quot.sound"
+            ],
+            "found": true,
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.theorem_G3_next_white_gate",
+            "ok": true,
+            "problems": [],
+            "typeMatches": true
+        },
+        {
+            "axioms": [
+                "propext",
+                "Classical.choice",
+                "Quot.sound"
+            ],
+            "found": true,
+            "kind": "theorem",
+            "name": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates.theorem_G3_infinitely_many_white_gates",
+            "ok": true,
+            "problems": [],
+            "typeMatches": true
+        }
+    ],
+    "importsStatements": true,
+    "module": "Ruliology.CellularAutomata.Rule30InfiniteWhiteGates",
+    "newAxioms": [],
+    "official": [],
+    "reasons": [],
+    "replay": {
+        "constants": 229,
+        "ok": true
+    },
+    "verdict": "pass",
+    "verifiedTargets": []
+}

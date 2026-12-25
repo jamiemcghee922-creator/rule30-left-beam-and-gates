@@ -1,0 +1,10 @@
+Previous 1,044-site sample, trapped sites: 326, evolved to row 4000.
+trapped channel = complement of original from trapping to T: 326 of 326
+gates: 145; predicted class at lock row = final class: 145 of 145
+later white diagonal white in flipped pattern from lock row to T: 145 of 145
+flipped diagonals w-2 and w-1 equal from lock row to T: 145 of 145
+shift = half period of trapped channel + bits x half periods of later channels: 326 of 326
+  channel 3: bits (0, 0, 0) -> s 1: 2, bits (0, 0, 1) -> s 9: 2, bits (0, 1, 0) -> s 5: 1, bits (0, 1, 1) -> s 13: 2, bits (1, 0, 1) -> s 11: 3, bits (1, 1, 1) -> s 15: 1
+  channel 8: bits (0, 0) -> s 2: 8, bits (0, 1) -> s 10: 6, bits (1, 0) -> s 6: 4, bits (1, 1) -> s 14: 7
+  channel 29: bits (0,) -> s 4: 35, bits (1,) -> s 12: 27
+  channel 400: bits () -> s 8: 228
